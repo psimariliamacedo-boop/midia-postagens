@@ -40,5 +40,5 @@ Obs.: contatos por WhatsApp vindos do perfil não aparecem nesses números (só 
 - 26/11: decidido: reels normais saem no Instagram + Facebook; reels de teste só no Instagram.
 
 ## Rotina do dia 05 — 05/12/2026
-- Perfil da Empresa (Metricool): outubro/2026 = 204 aparições na busca + 36 no Maps, 4 cliques no site, 4 ligações, 31 pedidos de rota, 8 avaliações novas no mês. Novembro: o Metricool parou de receber dados do Perfil a partir de 01/11 (provável reconexão necessária). Windsor pausado (plano grátis aceita 1 conta; há 3 conectadas). Sem números de novembro até a Marília reconectar ou mandar o print.
+- Perfil da Empresa (Metricool): outubro/2026 = 204 aparições na busca + 38 no Maps, 4 cliques no site, 4 ligações, 31 pedidos de rota, 8 avaliações novas no mês. Novembro: o Metricool parou de receber dados do Perfil a partir de 01/11 (provável reconexão necessária). Windsor pausado (plano grátis aceita 1 conta; há 3 conectadas). Sem números de novembro até a Marília reconectar ou mandar o print.
 - Postagens de janeiro escritas (entregas/postagens-google-janeiro.md): 8 posts, 06 a 30/01, aguardando aprovação.
