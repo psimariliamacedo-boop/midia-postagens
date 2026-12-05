@@ -640,3 +640,7 @@ Método: sugestões de autocompletar do Google (suggestqueries.google.com, hl=pt
 - ansiedade pode atrasar a menstruação
 - ansiedade pode causar diarreia
 - ansiedade pode causar pressão alta
+
+# Atualização 05/12/2026 (rotina do dia 05)
+- Sugestões do Google refeitas (472, mesmos temas): praticamente iguais às de 26/11. Novas: o que tdah em adulto · por que ansiedade dá sono · por que ansiedade causa tontura · por que o tdah faz você não sentir saudade · como psicólogo se veste (irrelevante).
+- Termos do Perfil de novembro: NÃO obtidos (Windsor pausado no plano grátis com 3 contas; Metricool sem dados do Perfil desde 01/11). Pedir print à Marília.
