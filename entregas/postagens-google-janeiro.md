@@ -13,7 +13,7 @@ A agenda de janeiro está aberta.
 
 Pra marcar, é só me chamar no WhatsApp. A gente combina o dia, o horário e se vai ser no consultório do Bela Vista IV, em Cosmópolis, ou online pelo Google Meet. Não precisa de encaminhamento.
 
-Atendo crianças a partir de 8 anos, adolescentes, adultos e casais. WhatsApp (19) 99784-7824.
+Atendo crianças a partir de 8 anos, adolescentes, adultos e casais. Me chama no WhatsApp.
 
 Marília Macêdo · Psicóloga e Neuropsicóloga · CRP 06/229488
 
@@ -81,8 +81,10 @@ Marília Macêdo · Psicóloga e Neuropsicóloga · CRP 06/229488
 *Busca real: "o que tdah em adulto", "tdah qual especialista procurar", "como tdah é diagnosticado"*
 Esquece compromisso, começa mil coisas e termina poucas, e passou a vida ouvindo que era desorganizada.
 
-Em adultos, o TDAH costuma aparecer assim, no dia a dia, e muita gente só começa a investigar na vida adulta. Quem fecha o diagnóstico é o médico. A avaliação neuropsicológica ajuda muito nesse caminho.
+Em adultos, o TDAH costuma aparecer assim, no dia a dia, e muita gente só começa a investigar depois de anos se cobrando.
 
-Reconhecer sinais não é diagnóstico. Avaliação em Cosmópolis.
+A avaliação neuropsicológica mostra com clareza onde estão as dificuldades e também os pontos fortes. Com esse retrato, o tratamento fica muito mais direcionado.
+
+Me conta no WhatsApp onde você sente mais dificuldade, no dia a dia ou nos estudos e no trabalho, que eu te sugiro algumas estratégias iniciais. Avaliação em Cosmópolis.
 
 Marília Macêdo · Psicóloga e Neuropsicóloga · CRP 06/229488
