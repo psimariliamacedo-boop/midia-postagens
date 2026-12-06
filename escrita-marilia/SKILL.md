@@ -42,3 +42,7 @@ Base: as legendas reais dela no Metricool (nov/2026). Releia o texto pronto com 
 
 ## Não inventar
 - Não criar detalhes que ela não confirmou (objetos do consultório, frequência de perguntas, histórias). Se precisar de cena, usar cena genérica do dia a dia, não "fato" sobre o consultório dela.
+
+## Avaliação neuropsicológica: como a Marília quer falar (06/12/2026)
+- NÃO enfatizar "quem fecha o diagnóstico é o médico". Falar das VANTAGENS do laudo: trocar o "eu acho que tenho dificuldade de foco" por um retrato concreto (ex.: "perda mensurável na atenção alternada e na memória de trabalho, mas lógica visual excelente"), mostrando dificuldades e pontos fortes, o que deixa o tratamento mais direcionado.
+- CTA preferido: "me conta onde sente mais dificuldade, no dia a dia (organização, prazos, esquecimentos) ou em momentos específicos (estudos, reuniões, leitura), que eu sugiro estratégias iniciais".
