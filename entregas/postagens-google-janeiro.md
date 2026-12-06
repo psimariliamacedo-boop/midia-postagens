@@ -1,13 +1,13 @@
 # Postagens do Google (Perfil da Empresa) · janeiro/2027
 
-Feitas na rotina do dia 05 (05/12/2026). 2 por semana, terça e sexta, 10h. A primeira sai em 06/01.
+Feitas na rotina do dia 05 (05/12/2026). 2 por semana, terça e sexta, 10h. A primeira sai em 05/01.
 Cada postagem responde uma pergunta real das sugestões de busca do Google (coletadas em 05/12/2026, ver perguntas-google.md). Skill escrita-marilia e CFP (sem preço, sem promessa, sem diagnóstico).
 Botão: "Saiba mais" → https://mariliamacedopsi.com.br/?utm_source=google&utm_medium=perfil-empresa&utm_campaign=posts
 Fotos sugeridas: as fotos do site (fotos-do-site.jpg) ou fotos novas do consultório, se a Marília mandar.
 
 ---
 
-## 1. Ter 06/01 · Como marcar a primeira sessão? (Foto 1)
+## 1. Ter 05/01 · Como marcar a primeira sessão? (Foto 1)
 *Busca real: "como fazer terapia online", "terapia precisa de encaminhamento"*
 A agenda de janeiro está aberta.
 
@@ -17,7 +17,7 @@ Atendo crianças a partir de 8 anos, adolescentes, adultos e casais. Me chama no
 
 Marília Macêdo · Psicóloga e Neuropsicóloga · CRP 06/229488
 
-## 2. Sex 09/01 · Janeiro Branco: quando procurar uma psicóloga? (Foto 6)
+## 2. Sex 08/01 · Janeiro Branco: quando procurar uma psicóloga? (Foto 6)
 *Busca real: "quando procurar psicólogo", "o que psicólogo trata", "por que terapia é importante"*
 Janeiro é o mês da campanha Janeiro Branco, que lembra que cuidar da saúde mental não é só pra quando a coisa aperta.
 
@@ -27,7 +27,7 @@ Atendimento em Cosmópolis e online, também à noite.
 
 Marília Macêdo · Psicóloga e Neuropsicóloga · CRP 06/229488
 
-## 3. Ter 13/01 · Quando fazer uma avaliação neuropsicológica? (Foto 7)
+## 3. Ter 12/01 · Quando fazer uma avaliação neuropsicológica? (Foto 7)
 *Busca real: "quando fazer uma avaliação neuropsicológica", "o que a avaliação neuropsicológica detecta", "qual profissional faz avaliação neuropsicológica"*
 As aulas voltam em fevereiro e a dúvida do ano passado continua: será que é atenção, será que é aprendizagem?
 
@@ -37,7 +37,7 @@ Faço avaliação a partir de 8 anos, em Cosmópolis. Reconhecer sinais não é 
 
 Marília Macêdo · Psicóloga e Neuropsicóloga · CRP 06/229488
 
-## 4. Sex 16/01 · Ansiedade pode dar tontura e falta de ar? (Foto 3)
+## 4. Sex 15/01 · Ansiedade pode dar tontura e falta de ar? (Foto 3)
 *Busca real: "por que ansiedade dá falta de ar", "por que ansiedade causa tontura", "ansiedade pode causar tontura"*
 O coração acelera, falta o ar, a cabeça roda. Muita gente vai parar no pronto-socorro achando que é outra coisa.
 
@@ -47,7 +47,7 @@ Atendimento em Cosmópolis e online.
 
 Marília Macêdo · Psicóloga e Neuropsicóloga · CRP 06/229488
 
-## 5. Ter 20/01 · Psicóloga pode dar atestado? (Foto 2)
+## 5. Ter 19/01 · Psicóloga pode dar atestado? (Foto 2)
 *Busca real: "psicólogo pode dar atestado", "quando psicólogo pode dar atestado", "terapia pode dar atestado"*
 O horário da sessão bate com o trabalho e você fica sem saber como justificar.
 
@@ -57,7 +57,7 @@ Atendo em Cosmópolis e online, com horários à noite e sábado de manhã, pra 
 
 Marília Macêdo · Psicóloga e Neuropsicóloga · CRP 06/229488
 
-## 6. Sex 23/01 · Psicóloga pode receitar remédio? (Foto 5)
+## 6. Sex 22/01 · Psicóloga pode receitar remédio? (Foto 5)
 *Busca real: "psicólogo pode receitar remédio", "quando o psicólogo encaminha para o psiquiatra"*
 Não pode. Quem receita remédio é o médico, como o psiquiatra.
 
@@ -67,7 +67,7 @@ Atendimento em Cosmópolis e online.
 
 Marília Macêdo · Psicóloga e Neuropsicóloga · CRP 06/229488
 
-## 7. Ter 27/01 · O que falar na terapia de casal? (Foto 4)
+## 7. Ter 26/01 · O que falar na terapia de casal? (Foto 4)
 *Busca real: "o que falar na terapia de casal", "como fazer terapia de casal", "quando a terapia de casal é indicada"*
 Muitos casais chegam sem saber por onde começar. Um olha pro outro esperando quem vai falar primeiro.
 
@@ -77,7 +77,7 @@ Terapia de casal presencial, no Bela Vista IV, em Cosmópolis.
 
 Marília Macêdo · Psicóloga e Neuropsicóloga · CRP 06/229488
 
-## 8. Sex 30/01 · TDAH em adulto: como aparece? (Foto 5 ou 7)
+## 8. Sex 29/01 · TDAH em adulto: como aparece? (Foto 5 ou 7)
 *Busca real: "o que tdah em adulto", "tdah qual especialista procurar", "como tdah é diagnosticado"*
 Esquece compromisso, começa mil coisas e termina poucas, e passou a vida ouvindo que era desorganizada.
 
