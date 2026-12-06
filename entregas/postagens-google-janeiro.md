@@ -1,6 +1,6 @@
 # Postagens do Google (Perfil da Empresa) · janeiro/2027
 
-Feitas na rotina do dia 05 (05/12/2026). 2 por semana, terça e sexta, 10h. A primeira sai na volta do recesso (06/01).
+Feitas na rotina do dia 05 (05/12/2026). 2 por semana, terça e sexta, 10h. A primeira sai em 06/01.
 Cada postagem responde uma pergunta real das sugestões de busca do Google (coletadas em 05/12/2026, ver perguntas-google.md). Skill escrita-marilia e CFP (sem preço, sem promessa, sem diagnóstico).
 Botão: "Saiba mais" → https://mariliamacedopsi.com.br/?utm_source=google&utm_medium=perfil-empresa&utm_campaign=posts
 Fotos sugeridas: as fotos do site (fotos-do-site.jpg) ou fotos novas do consultório, se a Marília mandar.
@@ -9,7 +9,7 @@ Fotos sugeridas: as fotos do site (fotos-do-site.jpg) ou fotos novas do consult�
 
 ## 1. Ter 06/01 · Como marcar a primeira sessão? (Foto 1)
 *Busca real: "como fazer terapia online", "terapia precisa de encaminhamento"*
-Voltei do recesso e a agenda de janeiro está aberta.
+A agenda de janeiro está aberta.
 
 Pra marcar, é só me chamar no WhatsApp. A gente combina o dia, o horário e se vai ser no consultório do Bela Vista IV, em Cosmópolis, ou online pelo Google Meet. Não precisa de encaminhamento.
 

@@ -120,7 +120,7 @@ Termos que levaram ao Perfil (período do app, provavelmente o mês corrente):
 - A rotina "Carol – atualizar agenda" (7h/12h/18h) trata QUALQUER evento da agenda principal como horário ocupado (só ignora aniversário). Por isso, todo evento de marketing:
   - título começa com "[Marketing]"; fica às 7h00–7h10 (antes do 1º horário de paciente, 8h) ou na segunda (fechado); disponibilidade "livre"; nunca dia inteiro.
 - Já criados: um evento por dia de postagem (Instagram do Metricool + Google Business) de 26/11 a 06/12 e Google Business 08–29/12; recorrentes: segunda 8h30 (relatórios), dia 1 (origem das pacientes), dia 5 (Google Business, a partir de jan), diário 7h40 (pauta do Instagram); 09/12 (Dia 14), 28/12 (Dia 30), 25/01 (Dia 60).
-- Recesso: sem atendimento de 23/12/2026 a 04/01/2027; volta 05/01.
+- Recesso (corrigido 06/12/2026): 29/12/2026 a 02/01/2027. NÃO enfatizar em postagens; a Carol agenda conforme a disponibilidade.
 
 ## Outras rotinas automáticas da conta (de outras conversas) — atenção a sobreposições
 - "Relatório semanal da ficha do Google" (seg 8h43): analisa a ficha E escreve 1 post semanal → sobrepõe à rotina do dia 05 (postagens do mês). Decidir com a Marília qual fica com os posts.
