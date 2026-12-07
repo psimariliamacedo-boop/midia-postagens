@@ -72,3 +72,6 @@ Fonte única sobre o site. Contato/CRP: skill `dados-profissionais-marilia`. An�
 - sitemap.xml com as 6 páginas. Sem preço em nenhuma página (CFP). Testado no iPhone: 0 imagens quebradas, menu com 6 links.
 - PUBLICADO em 07/12/2026 pela API da Netlify (site glittering-daffodil-5e837d, id 8fa38bda-4cd9-4c51-a58b-13d42e1b56fe; deploy 6b16013a602e1cf6c27f0afd). Todas as 6 páginas, sitemap, robots e botão redondo respondendo 200. Falta: enviar sitemap.xml no Search Console (Marília).
 - Fotos do site (img/foto-1..7): 1 retrato blusa branca; 2 sorrindo com tablet; 3 e 4 café (mãos); 5 livros na mão; 6 sentada com notebook; 7 livros de TCC. Não há foto do consultório novo nem de criança.
+
+## Correção 07/12/2026
+- Terapia de casal: presencial E online. Páginas terapia-de-casal e perguntas-frequentes corrigidas no ar. Publicação agora pode ser feita pela API da Netlify (chave salva no ambiente; site id 8fa38bda-4cd9-4c51-a58b-13d42e1b56fe, URLs sem .html).

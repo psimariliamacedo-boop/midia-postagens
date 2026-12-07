@@ -151,3 +151,7 @@ Termos que levaram ao Perfil (período do app, provavelmente o mês corrente):
 - Responder avaliações sozinho (CFP: nunca confirmar paciente nem citar atendimento).
 - Google Ads: ajustes que só reduzem desperdício (negativas, pausar palavras). Nunca aumentar orçamento. Manter ligado até o balanço de 28/12.
 - Ferramentas: Metricool PAGO (marca 7547062: Instagram, Facebook, Google Business, Google Ads) = leitura e agendamento. Windsor grátis: escritas no Google Business funcionam; leituras pausadas enquanto houver 3 contas conectadas (Facebook, Google Ads, GMB).
+
+## CORREÇÃO 07/12/2026: terapia de casal é PRESENCIAL E ONLINE
+- A Marília atende casais também online (Google Meet). Onde estiver escrito "casal só presencial" neste arquivo ou em outros, vale esta correção.
+- Já corrigido: site (terapia-de-casal e perguntas-frequentes, publicado na Netlify), serviço "Terapia de casal" no Perfil, posts do Google de 26/12 e 26/01. Pendente: título do Google Ads "Terapia de Casal Presencial" e instruções da Carol (skill carol-assistente-marilia diz "não atende casal online").
