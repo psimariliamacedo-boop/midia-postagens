@@ -11,7 +11,7 @@ Dados de contato/CRP: ver skill `dados-profissionais-marilia`.
 ## Regras de ouro
 - **Nada vai ao ar sem ordem explícita da Marília.** Criar/editar sempre com a campanha PAUSADA.
 - **Orçamento total: R$ 150 por mês** (R$ 4,93/dia). Só **1 campanha ativa** por vez.
-- Público (CORRIGIDO 26/11/2026): **crianças a partir de 8 anos, adolescentes, adultos e casais** (casal só presencial). Atende à noite e sábado 8h–12h. **Atendimento particular** (sem convênio; recibo para reembolso).
+- Público (CORRIGIDO 26/11/2026): **crianças a partir de 8 anos, adolescentes, adultos e casais** (terapia de casal presencial e online, corrigido 07/12). Atende à noite e sábado 8h–12h. **Atendimento particular** (sem convênio; recibo para reembolso).
 - Ética CFP: sem promessa de cura/resultado, sem preço no anúncio, "sigilo profissional" (nunca "absoluto").
 - **Não usar "Neuropsicóloga" nem "Especialista"** como título (exige título de especialista registrado no CRP). Usar **"Formação em Neuropsicologia"**. "Pós em Neuropsicologia" foi recusado por ela (soa rebaixado).
 - Site oficial: **https://mariliamacedopsi.com.br** (não usar psicologa-marilia-macedo.vercel.app).

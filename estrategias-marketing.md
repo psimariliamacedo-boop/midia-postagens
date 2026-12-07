@@ -59,6 +59,6 @@ Obs.: contatos por WhatsApp vindos do perfil não aparecem nesses números (só 
 - Termos de nov (Metricool, todos < 15): psicólogo cosmopolis, psicologo em cosmopolis, psicóloga, psicólogo, psicoterapia, psicologia, psicologa cosmopolis; "vida plena cosmopolis psicólogo" = nome de outra clínica (ignorar).
 - Google Ads no Metricool: sem linhas (verificar se o plano inclui anúncios). Meta Ads: não conectado no Metricool.
 - 07/12: Metricool pago; aprovações permanentes registradas; 7 fotos na galeria do Perfil e botão Agendar (WhatsApp) configurados via Windsor; rotinas do dia 05 e de segunda atualizadas.
-- 07/12: Windsor: Facebook e Google Ads desmarcados (só GMB ativo, dentro do plano grátis). Serviços do Perfil: mantidos os 16 que existiam + 'Terapia de casal' (só presencial) + 'Terapia para adolescentes' = 18. Netlify: credencial ainda não salva (401); aguardando a Marília gerar o token.
+- 07/12: Windsor: Facebook e Google Ads desmarcados (só GMB ativo, dentro do plano grátis). Serviços do Perfil: mantidos os 16 que existiam + 'Terapia de casal' (presencial e online, corrigido no mesmo dia) + 'Terapia para adolescentes' = 18. Netlify: credencial ainda não salva (401); aguardando a Marília gerar o token.
 - 07/12: SITE NOVO PUBLICADO na Netlify (6 páginas + botão WhatsApp + SEO). Recesso antigo retirado do FAQ antes de publicar.
 - 07/12: terapia de casal também ONLINE (correção da Marília). Site publicado com a correção (deploy Netlify 6b1602a5), serviço do Perfil e posts 26/12 e 26/01 atualizados.

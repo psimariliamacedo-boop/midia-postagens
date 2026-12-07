@@ -67,7 +67,7 @@ Fonte única sobre o site. Contato/CRP: skill `dados-profissionais-marilia`. An�
 - Publicar: Netlify → Deploys → arrastar a PASTA site-pacote inteira (substitui o site; tudo está dentro). Depois: Search Console → Sitemaps → enviar "sitemap.xml" e Inspeção de URL da página inicial.
 
 ## Site com páginas por tópico (26/11/2026) — entregas/site-pacote/ (zip ignorado no git)
-- Menu fixo no topo (☰) em todas as páginas: Início · Terapia para adultos (terapia.html) · Crianças e adolescentes (criancas-e-adolescentes.html) · Terapia de casal (terapia-de-casal.html, só presencial) · Avaliação neuropsicológica (avaliacao-neuropsicologica.html) · Perguntas frequentes (perguntas-frequentes.html, com dados estruturados FAQPage, 13 perguntas reais do Google).
+- Menu fixo no topo (☰) em todas as páginas: Início · Terapia para adultos (terapia.html) · Crianças e adolescentes (criancas-e-adolescentes.html) · Terapia de casal (terapia-de-casal.html, presencial e online) · Avaliação neuropsicológica (avaliacao-neuropsicologica.html) · Perguntas frequentes (perguntas-frequentes.html, com dados estruturados FAQPage, 13 perguntas reais do Google).
 - Botão do WhatsApp agora REDONDO (60 px, verde, canto inferior direito), igual ao exemplo que a Marília mandou (site da Isadora Mattos). Cada página tem botão com mensagem pronta do tema.
 - sitemap.xml com as 6 páginas. Sem preço em nenhuma página (CFP). Testado no iPhone: 0 imagens quebradas, menu com 6 links.
 - PUBLICADO em 07/12/2026 pela API da Netlify (site glittering-daffodil-5e837d, id 8fa38bda-4cd9-4c51-a58b-13d42e1b56fe; deploy 6b16013a602e1cf6c27f0afd). Todas as 6 páginas, sitemap, robots e botão redondo respondendo 200. Falta: enviar sitemap.xml no Search Console (Marília).
