@@ -144,3 +144,10 @@ Termos que levaram ao Perfil (período do app, provavelmente o mês corrente):
 - APLICADO: removidas negativas casal/infantil/crianca; +4 palavras no grupo Terapia (terapia de casal cosmópolis, psicóloga infantil cosmópolis, terapia infantil cosmópolis, psicóloga para adolescente cosmópolis); títulos "Terapia a partir de 8 anos", "Terapia de Casal Presencial", "Consultório no Bela Vista IV", "Avaliação a partir de 8 anos"; descrições novas.
 - RECUSADO pelo Google (política): as 3 palavras infantis do grupo Avaliação (avaliação neuropsicológica infantil, neuropsicóloga infantil, avaliação tdah infantil). Não reenviar igual; se quiser, pedir revisão/exceção pelo Google Ads ou testar outra forma ("avaliação neuropsicológica criança").
 - Anúncio do grupo Avaliação ainda "em análise" em 26/11.
+
+## Aprovações permanentes (07/12/2026, dadas pela Marília)
+- Postagens do Google: dia 05 escrever E agendar sozinho; só mandar resumo.
+- Perfil do Google: cadastrar serviços, botão Agendar, fotos — FEITO em 07/12: 7 fotos da sala na galeria (1 EXTERIOR + 6 INTERIOR) e link de agendamento (url_appointment) = WhatsApp com "Vi seu perfil no Google e quero agendar". Serviços: pendente (Windsor só substitui a lista inteira e as leituras estão pausadas; não sobrescrever sem ler a lista atual).
+- Responder avaliações sozinho (CFP: nunca confirmar paciente nem citar atendimento).
+- Google Ads: ajustes que só reduzem desperdício (negativas, pausar palavras). Nunca aumentar orçamento. Manter ligado até o balanço de 28/12.
+- Ferramentas: Metricool PAGO (marca 7547062: Instagram, Facebook, Google Business, Google Ads) = leitura e agendamento. Windsor grátis: escritas no Google Business funcionam; leituras pausadas enquanto houver 3 contas conectadas (Facebook, Google Ads, GMB).

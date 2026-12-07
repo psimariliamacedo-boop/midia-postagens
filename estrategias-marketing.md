@@ -58,3 +58,4 @@ Obs.: contatos por WhatsApp vindos do perfil não aparecem nesses números (só 
 - Pedidos de rota mais que dobraram (31 → 73): coerente com a Marília relatar muitos pacientes novos vindos do Google em novembro (mudança para a Santa Gertrudes + postagens + avaliações).
 - Termos de nov (Metricool, todos < 15): psicólogo cosmopolis, psicologo em cosmopolis, psicóloga, psicólogo, psicoterapia, psicologia, psicologa cosmopolis; "vida plena cosmopolis psicólogo" = nome de outra clínica (ignorar).
 - Google Ads no Metricool: sem linhas (verificar se o plano inclui anúncios). Meta Ads: não conectado no Metricool.
+- 07/12: Metricool pago; aprovações permanentes registradas; 7 fotos na galeria do Perfil e botão Agendar (WhatsApp) configurados via Windsor; rotinas do dia 05 e de segunda atualizadas.
