@@ -49,3 +49,12 @@ Obs.: contatos por WhatsApp vindos do perfil não aparecem nesses números (só 
 - 06/12: post 29/12 (TDAH) reescrito com a fala da Marília sobre as vantagens do laudo; sem aviso de recesso. Regra registrada na skill escrita-marilia.
 - 06/12: recesso real = 29/12/2026 a 02/01/2027, sem enfatizar. Avisos de recesso retirados dos posts 22/12, 26/12 e 29/12; rotina de segunda e skill atualizadas.
 - 06/12: Marília aprovou janeiro. 8 postagens do Google Business agendadas no Metricool (05, 08, 12, 15, 19, 22, 26 e 29/01, terças e sextas 10h; corrigido de quarta/sábado) com fotos da sala; post 30/01 sem 'quem fecha o diagnóstico é o médico', com foco nas vantagens da avaliação.
+
+## Metricool pago (07/12/2026) — dados do Perfil voltaram
+| Mês | Aparições busca | Maps | Cliques site | Ligações | Pedidos de rota | Avaliações novas |
+|---|---|---|---|---|---|---|
+| Out/2026 | 204 | 38 | 4 | 4 | 31 | 8 |
+| Nov/2026 | 208 | 45 | 6 | 5 | **73** | 5 |
+- Pedidos de rota mais que dobraram (31 → 73): coerente com a Marília relatar muitos pacientes novos vindos do Google em novembro (mudança para a Santa Gertrudes + postagens + avaliações).
+- Termos de nov (Metricool, todos < 15): psicólogo cosmopolis, psicologo em cosmopolis, psicóloga, psicólogo, psicoterapia, psicologia, psicologa cosmopolis; "vida plena cosmopolis psicólogo" = nome de outra clínica (ignorar).
+- Google Ads no Metricool: sem linhas (verificar se o plano inclui anúncios). Meta Ads: não conectado no Metricool.
