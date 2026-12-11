@@ -155,3 +155,5 @@ Termos que levaram ao Perfil (período do app, provavelmente o mês corrente):
 ## CORREÇÃO 07/12/2026: terapia de casal é PRESENCIAL E ONLINE
 - A Marília atende casais também online (Google Meet). Onde estiver escrito "casal só presencial" neste arquivo ou em outros, vale esta correção.
 - Já corrigido: site (terapia-de-casal e perguntas-frequentes, publicado na Netlify), serviço "Terapia de casal" no Perfil, posts do Google de 26/12 e 26/01. Pendente: título do Google Ads "Terapia de Casal Presencial" e instruções da Carol (skill carol-assistente-marilia diz "não atende casal online").
+
+- 11/12/2026: título do anúncio 832754418410 trocado de "Terapia de Casal Presencial" para "Casal: Presencial e Online" (aprovado pela Marília, aplicado, anúncio aprovado pelo Google, histórico mantido). Pendência de casal online encerrada. A Carol já tinha a regra certa no FAQ (regra_casal_online, faq_010).
